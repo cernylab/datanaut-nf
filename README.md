@@ -56,8 +56,8 @@ The dataset name is the file name without `_pdbid_chain.csv` (or without `.csv`,
 | `<dataset>.pdf` | summary plots: title page, list checks, then one page per data type |
 | `<dataset>_chains.csv` | one row per listed chain: found in the data release, NA type (RNA/DNA), method, eligibility and reason, data found (NtC, pairs, valence), UCQS, sequence group and number of its members in the list, pairing class, partner chains and those not in the list |
 | `<dataset>_list_summary.csv` | counts and percentages of the above |
-| `<dataset>_summary_{ntc,pairs,valence,validation,ucqs,redundancy,redundancy_freq,methods}.csv` | summary statistics of the plotted values (n, quantiles, mean, mode, ...) |
-| `<dataset>_{NtC,pairs,valence,validation,methods,UCQS}_stats.csv` | the rows of the PDB-wide tables for the listed chains |
+| `<dataset>_summary_*.csv` | summary statistics of the plotted values (n, quantiles, mean, mode, ...); one file each for `ntc`, `pairs`, `valence`, `validation`, `ucqs`, `redundancy`, `redundancy_freq`, `methods` |
+| `<dataset>_*_stats.csv` | the rows of the PDB-wide tables for the listed chains; one file each for `NtC`, `pairs`, `valence`, `validation`, `methods`, `UCQS` |
 | `<dataset>_redundant_stats.counts` | number of listed chains in each sequence group |
 | `<dataset>_plot.Rout` | log of the plotting step |
 | `RELEASE` | the data release used (date, numbers of PDB RNA/DNA chains) |
