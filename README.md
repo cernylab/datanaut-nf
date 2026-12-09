@@ -1,4 +1,4 @@
-# datanaut-nf
+<h1><img src="assets/datanaut-nf_logo.png" alt="datanaut-nf" width="720"></h1>
 
 Data and summary plots for lists of RNA/DNA chains from the PDB.
 
